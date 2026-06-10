@@ -1,0 +1,17 @@
+# 核心依赖
+numpy>=1.24.0
+Pillow>=10.0.0
+click>=8.0.0
+pyyaml>=6.0
+
+# 可选 AI 依赖 (pip install -e ".[ai]")
+# openai>=1.0.0
+
+# 可选语音转文字 (pip install -e ".[whisper]")
+# openai-whisper>=20231117
+
+# 可选场景检测 (pip install -e ".[scenedetect]")
+# scenedetect[opencv]>=0.6.0
+
+# 系统依赖（需要单独安装）
+# FFmpeg: https://ffmpeg.org/download.html
